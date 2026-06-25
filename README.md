@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Gowthami Ramesh
 
-<!--
-**GowthamiR30/GowthamiR30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Infrastructure Engineer with 11+ years of experience in:
 
-Here are some ideas to get you started:
+- Windows Server Administration
+- Patch Management
+- Active Directory
+- SCCM / MECM
+- IT Operations
+- Service Delivery
+- Incident & Change Management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently based in Grenoble, France and actively seeking IT Infrastructure and System Administration opportunities.
